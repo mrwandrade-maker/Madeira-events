@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Madeira Events 2027-2028
 BEGIN:VEVENT
 UID:9808-20270131@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Maratona do Funchal
@@ -24,7 +24,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/maratona-do-funchal/
 END:VEVENT
 BEGIN:VEVENT
 UID:11328-20270513@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270517
 SUMMARY:Concertos da Flor
@@ -39,7 +39,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/concertos-da-flor/
 END:VEVENT
 BEGIN:VEVENT
 UID:11325-20270509@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Madeira Flower Classic Auto Parade
@@ -56,7 +56,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/madeira-flower-classic-auto-
 END:VEVENT
 BEGIN:VEVENT
 UID:11323-20270508@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Atuação dos Grupos da Flor
@@ -70,7 +70,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/atuacoes-dos-grupos-da-flor/
 END:VEVENT
 BEGIN:VEVENT
 UID:11323-20270522@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Atuação dos Grupos da Flor
@@ -84,7 +84,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/atuacoes-dos-grupos-da-flor/
 END:VEVENT
 BEGIN:VEVENT
 UID:16707-20270507@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Muro da Solidariedade
@@ -99,7 +99,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/muro-da-solidariedade/
 END:VEVENT
 BEGIN:VEVENT
 UID:11332-20270501@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Muro da Esperança
@@ -113,7 +113,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/muro-da-esperanca/
 END:VEVENT
 BEGIN:VEVENT
 UID:11317-20270528@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
 SUMMARY:Madeira Classic Car Revival
@@ -128,7 +128,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/madeira-classic-car-revival/
 END:VEVENT
 BEGIN:VEVENT
 UID:11334-20270515@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Madeira Flower Collection
@@ -144,7 +144,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/madeira-flower-collection/
 END:VEVENT
 BEGIN:VEVENT
 UID:14846-20270529@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Concurso Vestir à Época
@@ -158,7 +158,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/concurso-vestir-a-epoca/
 END:VEVENT
 BEGIN:VEVENT
 UID:11330-20270429@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270531
 SUMMARY:Instalações florais
@@ -173,7 +173,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/instalacoes-florais/
 END:VEVENT
 BEGIN:VEVENT
 UID:9843-20270209@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Cortejo Trapalhão
@@ -187,7 +187,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/cortejo-trapalhao/
 END:VEVENT
 BEGIN:VEVENT
 UID:9831-20270128@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Festa dos Compadres
@@ -202,7 +202,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/festa-dos-compadres/
 END:VEVENT
 BEGIN:VEVENT
 UID:9831-20270130@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Festa dos Compadres
@@ -217,7 +217,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/festa-dos-compadres/
 END:VEVENT
 BEGIN:VEVENT
 UID:9831-20270204@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Festa dos Compadres
@@ -232,7 +232,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/festa-dos-compadres/
 END:VEVENT
 BEGIN:VEVENT
 UID:12443-20270901@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270905
 SUMMARY:Festa das Vindimas (Blandy)
@@ -249,7 +249,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/festa-das-vindimas-blandy/
 END:VEVENT
 BEGIN:VEVENT
 UID:17055-20270709@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270719
 SUMMARY:Festival Gastronómico da Madeira – SAL
@@ -264,7 +264,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/festival-gastronomico-da-mad
 END:VEVENT
 BEGIN:VEVENT
 UID:11894-20270605@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Concurso Internacional de Fogo de Artifício da Madeira
@@ -283,7 +283,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/concurso-internacional-de-fo
 END:VEVENT
 BEGIN:VEVENT
 UID:11894-20270612@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Concurso Internacional de Fogo de Artifício da Madeira
@@ -302,7 +302,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/concurso-internacional-de-fo
 END:VEVENT
 BEGIN:VEVENT
 UID:11894-20270619@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Concurso Internacional de Fogo de Artifício da Madeira
@@ -321,7 +321,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/concurso-internacional-de-fo
 END:VEVENT
 BEGIN:VEVENT
 UID:11883-20270604@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270607
 SUMMARY:Mercado Quinhentista
@@ -339,7 +339,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/mercado-quinhentista/
 END:VEVENT
 BEGIN:VEVENT
 UID:11893-20270605@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Espetáculos Piromusicais
@@ -356,7 +356,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/espetaculos-piromusicais/
 END:VEVENT
 BEGIN:VEVENT
 UID:11893-20270612@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Espetáculos Piromusicais
@@ -373,7 +373,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/espetaculos-piromusicais/
 END:VEVENT
 BEGIN:VEVENT
 UID:11893-20270619@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Espetáculos Piromusicais
@@ -390,7 +390,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/espetaculos-piromusicais/
 END:VEVENT
 BEGIN:VEVENT
 UID:11893-20270626@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Espetáculos Piromusicais
@@ -407,7 +407,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/espetaculos-piromusicais/
 END:VEVENT
 BEGIN:VEVENT
 UID:11895-20270604@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270628
 SUMMARY:Mercadinho Sunset de Verão
@@ -424,7 +424,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/sunsets-de-verao/
 END:VEVENT
 BEGIN:VEVENT
 UID:16941-20270605@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270627
 SUMMARY:Ópera no Pico
@@ -439,7 +439,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/opera-no-pico/
 END:VEVENT
 BEGIN:VEVENT
 UID:20333-20270604@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:DOC. Atlântico
@@ -453,7 +453,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/doc-atlantico/
 END:VEVENT
 BEGIN:VEVENT
 UID:20333-20270611@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:DOC. Atlântico
@@ -467,7 +467,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/doc-atlantico/
 END:VEVENT
 BEGIN:VEVENT
 UID:20333-20270618@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:DOC. Atlântico
@@ -481,7 +481,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/doc-atlantico/
 END:VEVENT
 BEGIN:VEVENT
 UID:20333-20270625@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:DOC. Atlântico
@@ -495,7 +495,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/doc-atlantico/
 END:VEVENT
 BEGIN:VEVENT
 UID:11911-20270607@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270613
 SUMMARY:Semana Regional das Artes
@@ -510,7 +510,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/semana-regional-das-artes/
 END:VEVENT
 BEGIN:VEVENT
 UID:9812-20270424@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270426
 SUMMARY:MIUT - Madeira Island Ultra Trail
@@ -532,7 +532,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/miut-madeira-island-ultra-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:12914-20270105@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Cantar dos Reis
@@ -551,7 +551,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/cantar-dos-reis/
 END:VEVENT
 BEGIN:VEVENT
 UID:16705-20270429@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270531
 SUMMARY:Mercadinho das Flores e dos Produtos Regionais
@@ -567,7 +567,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/mercadinho-das-flores-e-dos-
 END:VEVENT
 BEGIN:VEVENT
 UID:9729-20270203@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270215
 SUMMARY:Carnaval
@@ -583,7 +583,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/carnaval/
 END:VEVENT
 BEGIN:VEVENT
 UID:13147-20270202@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Concerto de Carnaval | OCM
@@ -602,7 +602,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/concerto-de-carnaval-ocm/
 END:VEVENT
 BEGIN:VEVENT
 UID:15653-20270130@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:Mostra da Poncha e do Mel da Serra de Água
@@ -618,7 +618,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/mostra-da-poncha-e-do-mel-da
 END:VEVENT
 BEGIN:VEVENT
 UID:9840-20270205@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270207
 SUMMARY:Cortejo Alegórico Carnaval
@@ -634,7 +634,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/cortejo-alegorico-carnaval/
 END:VEVENT
 BEGIN:VEVENT
 UID:11319-20270502@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Grande Cortejo Alegórico
@@ -649,7 +649,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/grande-cortejo-alegorico-fes
 END:VEVENT
 BEGIN:VEVENT
 UID:11319-20270516@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Grande Cortejo Alegórico
@@ -664,7 +664,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/grande-cortejo-alegorico-fes
 END:VEVENT
 BEGIN:VEVENT
 UID:11993-20270904@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270906
 SUMMARY:Concertos das Vinhas ao Lagar
@@ -679,7 +679,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/concertos-das-vinhas-ao-laga
 END:VEVENT
 BEGIN:VEVENT
 UID:11993-20270911@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270913
 SUMMARY:Concertos das Vinhas ao Lagar
@@ -694,7 +694,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/concertos-das-vinhas-ao-laga
 END:VEVENT
 BEGIN:VEVENT
 UID:11977-20270822@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270827
 SUMMARY:Semana Europeia de Folclore
@@ -709,7 +709,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/semana-europeia-de-folclore/
 END:VEVENT
 BEGIN:VEVENT
 UID:11979-20270826@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270826
 DTEND;VALUE=DATE:20270913
 SUMMARY:Madeira Wine Lounge
@@ -723,7 +723,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/madeira-wine-lounge/
 END:VEVENT
 BEGIN:VEVENT
 UID:11998-20270911@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:Festa das Vindimas do Estreito
@@ -740,7 +740,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/festa-das-vindimas-do-estrei
 END:VEVENT
 BEGIN:VEVENT
 UID:20687-20270924@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270926
 SUMMARY:X Torneio Colombo's Golf Trophy
@@ -754,7 +754,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/x-torneio-colombos-golf-trop
 END:VEVENT
 BEGIN:VEVENT
 UID:9784-20270923@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270926
 SUMMARY:Festival Colombo
@@ -767,7 +767,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/festival-colombo/
 END:VEVENT
 BEGIN:VEVENT
 UID:12510-20270927@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270928
 SUMMARY:Dia Mundial do Turismo
@@ -781,7 +781,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/dia-mundial-do-turismo/
 END:VEVENT
 BEGIN:VEVENT
 UID:11935-20270705@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270711
 SUMMARY:Funchal Jazz Festival
@@ -795,7 +795,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/funchal-jazz-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:9838-20270204@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Carnaval Solidário
@@ -811,7 +811,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/carnaval-solidario/
 END:VEVENT
 BEGIN:VEVENT
 UID:13153-20270204@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Carnaval das Crianças
@@ -827,7 +827,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/carnaval-das-criancas/
 END:VEVENT
 BEGIN:VEVENT
 UID:9790-20271005@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271011
 SUMMARY:Festival da Natureza
@@ -840,7 +840,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/festival-da-natureza/
 END:VEVENT
 BEGIN:VEVENT
 UID:14699-20270518@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270522
 SUMMARY:Dia Internacional dos Museus
@@ -857,7 +857,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/dia-internacional-dos-museus
 END:VEVENT
 BEGIN:VEVENT
 UID:9757-20270604@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270628
 SUMMARY:Festival do Atlântico
@@ -870,7 +870,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/festival-do-atlantico/
 END:VEVENT
 BEGIN:VEVENT
 UID:9764-20270717@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270719
 SUMMARY:Clássicos na Magnólia
@@ -884,7 +884,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/classicos-na-magnolia/
 END:VEVENT
 BEGIN:VEVENT
 UID:9776-20270822@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270913
 SUMMARY:Festa do Vinho
@@ -897,7 +897,7 @@ URL:https://visitmadeira.com/pt/a-acontecer/eventos/festa-do-vinho/
 END:VEVENT
 BEGIN:VEVENT
 UID:9743-20270429@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270531
 SUMMARY:Festa da Flor
@@ -909,56 +909,8 @@ DESCRIPTION:A Festa da Flor ocorre com a chegada da primavera\, onde os jar
 URL:https://visitmadeira.com/pt/a-acontecer/eventos/festa-da-flor/
 END:VEVENT
 BEGIN:VEVENT
-UID:15659-20270101@visitmadeira.com
-DTSTAMP:20270101T120446Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Concerto de Ano Novo | OCM
-LOCATION:Funchal
-DESCRIPTION:A Associação Notas e Sinfonias Atlânticas apresenta o tradic
- ional concerto de “Ano Novo” da Orquestra Clássica da Madeira\, espet
- áculo que terá lugar no Teatro Municipal Baltazar Dias\, no dia 1 de jan
- eiro de 2027.\\nMais info: https://visitmadeira.com/pt/a-acontecer/eventos
- /concerto-de-ano-novo-ocm/\\nSite oficial: https://eventsmadeira.com/event
- o/concerto-de-ano-novo-ocm/
-URL:https://visitmadeira.com/pt/a-acontecer/eventos/concerto-de-ano-novo-ocm/
-END:VEVENT
-BEGIN:VEVENT
-UID:21432-20270101@visitmadeira.com
-DTSTAMP:20270101T120446Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Madeira Plunge
-LOCATION:Funchal
-DESCRIPTION:O Madeira Plunge está de regresso para a sua 11.ª edição\, 
- convidando madeirenses e visitantes a dar as boas-vindas ao novo ano com u
- m mergulho solidário no mar\, no Complexo Balnear do Lido\, no Funchal.\\
- nMais info: https://visitmadeira.com/pt/a-acontecer/eventos/madeira-plunge
- /\\nSite oficial: https://eventsmadeira.com/evento/madeira-plunge/
-URL:https://visitmadeira.com/pt/a-acontecer/eventos/madeira-plunge/
-END:VEVENT
-BEGIN:VEVENT
-UID:11649-20270101@visitmadeira.com
-DTSTAMP:20270101T120446Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Concertos Semanais da Orquestra de Bandolins
-LOCATION:Funchal
-DESCRIPTION:Reconhecida como a Orquestra de Bandolins mais antiga e mais jo
- vem da Europa\, uma distinção de relevância numa região de excelência
-  no seio da comunidade europeia\, a Orquestra de Bandolins da Madeira® a
- presenta-se na Temporada Artística 2026/2027 com uma proposta artística 
- única e diversificada\, contemplando programas adaptados ao bandolim dos 
- grandes clássicos da música mundial\, primando pela qualidade que nos é
-  reconhecida na preservação e divulgação da história do bandolim na 
- Madeira.\\nMais info: https://visitmadeira.com/pt/a-acontecer/eventos/conc
- ertos-semanais-da-orquestra-de-bandolins/\\nSite oficial: https://eventsma
- deira.com/evento/concertos-semanais-da-orquestra-de-bandolins/
-URL:https://visitmadeira.com/pt/a-acontecer/eventos/concertos-semanais-da-orquestra-de-bandolins/
-END:VEVENT
-BEGIN:VEVENT
 UID:11649-20270106@visitmadeira.com
-DTSTAMP:20270101T120446Z
+DTSTAMP:20270102T110237Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Concertos Semanais da Orquestra de Bandolins
